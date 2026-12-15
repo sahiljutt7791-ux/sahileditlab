@@ -1,0 +1,1125 @@
+<!doctype html><html lang="en"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
+/* ===== EDIT LAB / app-like creative studio layer ===== */
+:root{
+  --surface:#11151b;--surface-2:#171d25;--glass:rgba(19,25,33,.78);
+  --lime:#c8ff57;--violet:#9d8cff;--radius-xl:22px;
+}
+body{
+  background:
+    radial-gradient(ellipse at 14% 5%,rgba(42,212,193,.085),transparent 34rem),
+    radial-gradient(ellipse at 92% 22%,rgba(255,106,43,.075),transparent 34rem),
+    #090b0f;
+}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.18;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 72%)}
+.top{background:rgba(8,10,14,.86);border-bottom-color:rgba(255,255,255,.08);backdrop-filter:blur(18px)}
+.brand-en{font-size:1.72rem;letter-spacing:.09em}
+.nav a{font-size:.83rem;letter-spacing:.02em}
+.hero{position:relative;overflow:hidden;padding-block:64px 50px;background:radial-gradient(800px 500px at 82% 10%,rgba(42,212,193,.13),transparent 65%),radial-gradient(700px 420px at 0% 70%,rgba(255,106,43,.12),transparent 65%),transparent}
+.hero:before{content:"";position:absolute;right:-180px;top:20px;width:440px;height:440px;border:1px solid rgba(42,212,193,.12);border-radius:50%;box-shadow:0 0 0 42px rgba(42,212,193,.018),0 0 0 84px rgba(42,212,193,.014);pointer-events:none}
+.h-en{font-size:clamp(4rem,14vw,9.6rem);letter-spacing:.035em;text-shadow:0 18px 60px rgba(0,0,0,.4)}
+.lead{max-width:42rem;color:#b9c2ce}
+.btn{border-radius:10px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-o{box-shadow:0 8px 28px rgba(255,106,43,.2)}
+.btn-t{border-color:rgba(42,212,193,.55);background:rgba(42,212,193,.06)}
+.showcase{display:grid;grid-template-columns:minmax(250px,.78fr) minmax(0,1.22fr);gap:28px;align-items:center;margin:42px 0 12px;padding:24px;border:1px solid rgba(255,255,255,.09);border-radius:24px;background:linear-gradient(135deg,rgba(22,29,37,.92),rgba(11,14,19,.76));box-shadow:0 24px 80px rgba(0,0,0,.28);position:relative;isolation:isolate}
+.showcase:before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:radial-gradient(500px 250px at 0% 100%,rgba(42,212,193,.09),transparent 70%)}
+.showcase-kicker{display:flex;align-items:center;gap:9px;font:600 .68rem var(--f-mono);letter-spacing:.15em;color:var(--teal)}
+.showcase-kicker i,.live-dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime);display:inline-block}
+.showcase-copy h2{font:400 clamp(2.1rem,4.5vw,3.7rem)/1.02 var(--f-display);letter-spacing:.015em;margin:18px 0 12px}
+.showcase-copy h2 em{font-style:normal;color:var(--orange)}
+.showcase-copy p{max-width:320px;color:var(--mute);font-size:.94rem}
+.showcase-link{display:inline-flex;gap:16px;align-items:center;margin-top:24px;text-decoration:none;font-size:.88rem;font-weight:700;color:var(--teal)}
+.showcase-link b{font-size:1.2rem}
+.showcase-gallery{height:300px;position:relative;display:grid;grid-template-columns:1.2fr .8fr;grid-template-rows:1fr 1fr;gap:12px;min-width:0}
+.shot{margin:0;position:relative;overflow:hidden;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:#1b222a;box-shadow:0 15px 35px rgba(0,0,0,.3)}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.82);transition:transform .6s,filter .6s}
+.shot:hover img{transform:scale(1.06);filter:saturate(1.15)}
+.shot:after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+.shot figcaption{position:absolute;z-index:1;left:13px;right:13px;bottom:12px;display:grid;gap:3px}
+.shot figcaption span{font:500 .58rem var(--f-mono);letter-spacing:.1em;color:#c4d0d2}
+.shot figcaption b{font:400 1.05rem var(--f-display);letter-spacing:.05em}
+.shot-main{grid-row:1/3}
+.shot-top,.shot-bottom{min-height:0}
+.gallery-stamp{position:absolute;right:-9px;top:42%;width:58px;height:58px;border-radius:50%;display:grid;place-content:center;text-align:center;background:var(--lime);color:#10140b;font:700 1.05rem var(--f-display);line-height:.9;box-shadow:0 8px 25px rgba(0,0,0,.4);transform:rotate(10deg)}
+.gallery-stamp small{font:700 .42rem var(--f-mono);letter-spacing:.08em;margin-top:4px}
+.tl{border-radius:14px;background:rgba(18,22,29,.88);border-color:rgba(255,255,255,.1);box-shadow:0 18px 50px rgba(0,0,0,.2)}
+.sec{padding-block:76px}
+.sec-h{margin-bottom:30px}
+.sec-h h2{letter-spacing:-.035em}
+.feature-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 24px}
+.feature-strip>div{display:grid;grid-template-columns:36px 1fr;align-items:center;gap:1px 10px;padding:13px;border:1px solid rgba(255,255,255,.08);border-radius:13px;background:rgba(18,23,30,.72)}
+.feature-icon{grid-row:span 2;width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:rgba(42,212,193,.1);color:var(--teal);font-size:1.1rem}
+.feature-strip b{font-size:.78rem}
+.feature-strip small{font-size:.67rem;color:var(--mute)}
+.studio-shell{padding:16px;border:1px solid rgba(255,255,255,.1);border-radius:22px;background:linear-gradient(145deg,rgba(20,26,34,.96),rgba(11,14,19,.96));box-shadow:0 28px 90px rgba(0,0,0,.32)}
+.studio-topline{display:flex;justify-content:space-between;gap:12px;padding:0 3px 14px;color:#7f8a99;font:600 .62rem var(--f-mono);letter-spacing:.12em}
+.studio-topline span:first-child{color:#c9d1dc}
+.studio-topline b{color:var(--lime);font-size:.8rem}
+.tabs{border-radius:11px;border-color:rgba(255,255,255,.1);background:#0d1117}
+.tab{font-size:.87rem}
+.tab[aria-selected=true]{background:var(--lime);color:#11160a}
+.cards{gap:10px}
+.card{min-height:94px;border-radius:13px;padding:14px;background:linear-gradient(145deg,#1a2029,#12171e);border-color:rgba(255,255,255,.075);transition:transform .2s,border-color .2s,background .2s}
+.card:hover{transform:translateY(-3px);border-color:rgba(42,212,193,.5)}
+.card[aria-pressed=true]{border-color:var(--lime);background:linear-gradient(145deg,rgba(200,255,87,.13),#141a20);box-shadow:inset 0 0 0 1px rgba(200,255,87,.12)}
+.panel{border-radius:16px;padding:18px;background:rgba(10,14,19,.72);border-color:rgba(255,255,255,.08)}
+.tool-head{padding-bottom:13px;border-bottom:1px solid rgba(255,255,255,.07)}
+.tool-head h3{font-size:1.4rem;letter-spacing:-.025em}
+.stage{border-radius:14px;border-color:rgba(255,255,255,.12);background:repeating-conic-gradient(#1a2028 0 25%,#12171e 0 50%) 0 0/22px 22px;min-height:240px}
+.stage canvas{border-radius:8px}
+.file{border-radius:11px;background:rgba(42,212,193,.045);transition:background .2s,transform .2s}
+.file:hover{background:rgba(42,212,193,.1);transform:translateY(-1px)}
+.chip{border-radius:99px;background:#1a2029;border-color:rgba(255,255,255,.09)}
+.chip[aria-pressed=true]{border-color:var(--lime);color:var(--lime);background:rgba(200,255,87,.07)}
+.fld input,.fld select,.fld textarea,.inp{border-radius:9px;background:#0c1016;border-color:rgba(255,255,255,.12)}
+.sl input{accent-color:var(--lime)}
+.svc article{border-radius:16px;background:linear-gradient(145deg,#171d25,#10151b);border-color:rgba(255,255,255,.08);transition:transform .2s,border-color .2s}
+.svc article:hover{transform:translateY(-4px);border-color:rgba(42,212,193,.35)}
+.ba{border-radius:16px}
+.wa-card{border-radius:18px}
+.soc{border-radius:13px}
+.mobile-dock{display:none}
+@media(max-width:760px){
+  .hero{padding-block:44px 34px}
+  .showcase{grid-template-columns:1fr;padding:18px;gap:18px;margin-top:30px}
+  .showcase-copy h2{font-size:2.6rem}
+  .showcase-gallery{height:245px}
+  .feature-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .feature-strip>div{padding:10px;grid-template-columns:30px 1fr;gap:1px 8px}
+  .feature-icon{width:29px;height:29px}
+  .feature-strip b{font-size:.72rem}
+  .feature-strip small{font-size:.61rem}
+  .studio-shell{padding:10px;border-radius:17px}
+  .studio-topline{font-size:.54rem}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card{min-height:82px;padding:11px}
+  .panel{padding:13px}
+  .sec{padding-block:58px}
+  body{padding-bottom:76px}
+  .mobile-dock{position:fixed;z-index:60;left:12px;right:12px;bottom:max(10px,env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,1fr);padding:8px 5px;border:1px solid rgba(255,255,255,.13);border-radius:18px;background:rgba(13,17,23,.92);backdrop-filter:blur(20px);box-shadow:0 12px 40px rgba(0,0,0,.5)}
+  .mobile-dock a{display:grid;justify-items:center;gap:2px;text-decoration:none;color:#aab3c0;font-size:.62rem;font-weight:600}
+  .mobile-dock a span{font-size:1.2rem;line-height:1.2;color:var(--teal)}
+  .mobile-dock a:active{color:var(--lime)}
+}
+@media(max-width:390px){
+  .showcase-gallery{height:210px;gap:7px}
+  .shot figcaption b{font-size:.85rem}
+  .gallery-stamp{width:48px;height:48px;font-size:.9rem}
+  .feature-strip small{font-size:.57rem}
+}
+
+</style></head><body>
+<title>SAHILJUTT Edit Lab — Creative Studio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Personal portfolio and services site for SAHILJUTT, a video editor and graphic designer. Includes free in-browser tools for photo editing, colour grading, cropping, thumbnails, palettes, video trimming, frame capture and subtitle timing, plus a WhatsApp contact and links to Facebook, Instagram and other pages. Dark cinematic look with teal and orange accents, written in English.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout concept: the whole site is one edit timeline. A sticky header, a hero that plays a live timeline, a tool bench with 11 working tools, services, a before/after grade slider, the workflow, then contact. Cinematic teal + orange on ink. */
+:root{
+  --ink:#0b0c0f; --panel:#13151a; --panel-2:#1a1d24; --line:#2a2e38;
+  --fg:#eef0f4; --mute:#9aa2b1;
+  --orange:#ff6a2b; --orange-d:#8a3412; --teal:#2ad4c1; --teal-d:#176b62;
+  --f-display:"Anton",Impact,sans-serif;
+  --f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{background:var(--ink);color:var(--fg);font:400 16px/1.6 var(--f-body);-webkit-text-size-adjust:100%;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:30}
+img,canvas,video{max-width:100%}
+a{color:inherit}
+h1,h2,h3,p{margin:0}
+h2,h3{text-wrap:balance}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.sec{padding-block:64px}
+.sec-h{display:grid;gap:8px;margin-bottom:28px;max-width:44rem}
+.eyebrow{font:600 .78rem/1.4 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+h2{font:700 clamp(1.7rem,5vw,2.6rem)/1.2 var(--f-body);letter-spacing:-.01em}
+.sub{color:var(--mute)}
+.mono{font-family:var(--f-mono)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:6px;border:1px solid var(--line);background:var(--panel-2);color:var(--fg);font:600 .95rem/1.2 var(--f-body);text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--mute)}
+.btn-o{background:var(--orange);border-color:var(--orange);color:#140803}
+.btn-o:hover{background:#ff8049;border-color:#ff8049}
+.btn-t{background:transparent;border-color:var(--teal);color:var(--teal)}
+.btn.sm{min-height:38px;padding:6px 14px;font-size:.9rem}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:rgba(11,12,15,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.top-in{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;padding-block:8px}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;margin-right:auto}
+.brand-en{font:400 1.55rem/1 var(--f-display);letter-spacing:.075em;text-shadow:0 0 18px rgba(255,106,43,.16)}
+.brand-en b{font-weight:400;color:var(--orange)}
+.nav{order:3;flex:1 1 100%;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-inline:-6px}
+.nav::-webkit-scrollbar{display:none}
+.nav a{padding:8px 12px;text-decoration:none;color:var(--mute);font-weight:500;white-space:nowrap;border-radius:6px}
+.nav a:hover{color:var(--fg);background:var(--panel-2)}
+@media(min-width:760px){.nav{order:0;flex:0 1 auto}.top-in{flex-wrap:nowrap}.brand{margin-right:auto}}
+
+/* hero */
+.hero{padding-block:48px 56px;background:radial-gradient(900px 420px at 85% -10%,rgba(42,212,193,.13),transparent 60%),radial-gradient(700px 380px at 0% 100%,rgba(255,106,43,.12),transparent 60%),var(--ink)}
+h1{margin:10px 0 18px}
+.brand-en b,.h-en b{ text-shadow:0 0 26px rgba(255,106,43,.2) }
+.hero .eyebrow{letter-spacing:.16em}
+.hero .lead{line-height:1.8}
+.h-en{display:block;font:400 clamp(3.3rem,15.5vw,9.5rem)/.95 var(--f-display);letter-spacing:.015em}
+.h-en b{font-weight:400;color:var(--orange)}
+.lead{max-width:40rem;font-size:clamp(1.02rem,2.6vw,1.2rem);color:#c9cfda}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.tl{margin-top:44px;border:1px solid var(--line);border-radius:8px;background:var(--panel);overflow:hidden}
+.tl-bar{display:flex;justify-content:space-between;gap:12px;padding:8px 14px;border-bottom:1px solid var(--line);font:400 .74rem/1.4 var(--f-mono);color:var(--mute)}
+.tl-bar #tc{color:var(--orange);font-weight:600}
+.tl-body{position:relative;--p:.38;padding:8px 12px 14px 0}
+.tl-ruler{height:16px;margin:0 0 6px 46px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 5%)}
+.tl-track{display:grid;grid-template-columns:46px minmax(0,1fr);align-items:center;margin-bottom:6px}
+.tl-track>b{font:600 .7rem var(--f-mono);color:var(--mute);text-align:center}
+.tl-lane{position:relative;height:34px;background:rgba(255,255,255,.025);border-radius:3px}
+.clip{position:absolute;top:3px;bottom:3px;border-radius:3px;font:500 .72rem/28px var(--f-body);padding:0 8px;overflow:hidden;white-space:nowrap;font-style:normal;color:#0b0c0f}
+.clip.o{background:linear-gradient(var(--orange),#e0501a)}
+.clip.t{background:linear-gradient(var(--teal),#1fa898)}
+.clip.a{background:var(--teal-d);display:flex;align-items:center;gap:1px;padding:0 2px}
+.clip.a s{flex:1;background:var(--teal);opacity:.85;min-height:2px;border-radius:1px}
+.playhead{position:absolute;top:6px;bottom:6px;width:2px;background:#fff;left:calc(46px + (100% - 58px) * var(--p));box-shadow:0 0 12px rgba(255,255,255,.6);pointer-events:none}
+.playhead::before{content:"";position:absolute;top:-2px;left:-5px;border:6px solid transparent;border-top:8px solid #fff;border-bottom:0}
+
+/* tools */
+.tabs{display:inline-grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:18px;max-width:100%}
+.tab{min-height:44px;padding:8px 22px;background:transparent;border:0;color:var(--mute);font:600 1rem var(--f-body);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--orange);color:#140803}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:18px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1000px){.cards{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.card{display:grid;gap:2px;align-content:start;text-align:left;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--fg);cursor:pointer;font-family:var(--f-body)}
+.card strong{font-size:.95rem;line-height:1.35}
+.card span{font-size:.8rem;line-height:1.4;color:var(--mute)}
+.card:hover{border-color:var(--mute)}
+.card[aria-pressed="true"]{border-color:var(--orange);background:linear-gradient(180deg,rgba(255,106,43,.14),var(--panel))}
+.panel{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:18px}
+@media(min-width:760px){.panel{padding:26px}}
+.tool-head{margin-bottom:16px}
+.tool-head h3{font:700 1.35rem/1.3 var(--f-body)}
+.tool-head p{color:var(--mute);font-size:.95rem}
+.two{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.two{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+.stage{background:repeating-conic-gradient(#15171c 0 25%,#101216 0 50%) 0 0/20px 20px;border:1px solid var(--line);border-radius:6px;display:grid;place-items:center;padding:8px;min-height:160px;align-self:start}
+.stage canvas{display:block;max-width:100%;height:auto;max-height:70vh}
+.note{font-size:.8rem;color:var(--mute);margin-top:6px}
+.ctrls{display:grid;gap:14px;align-content:start;min-width:0}
+.file{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;border:1px dashed var(--teal);border-radius:6px;color:var(--teal);font-weight:600;cursor:pointer}
+.file:focus-within{outline:2px solid var(--teal);outline-offset:2px}
+.file input{position:absolute;opacity:0;width:1px;height:1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:36px;padding:4px 14px;border-radius:99px;border:1px solid var(--line);background:var(--panel-2);color:var(--fg);font:500 .88rem var(--f-body);cursor:pointer}
+.chip:hover{border-color:var(--mute)}
+.chip[aria-pressed="true"]{border-color:var(--teal);color:var(--teal)}
+.sliders{display:grid;gap:10px 18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.sl{display:grid;grid-template-columns:1fr auto;gap:2px 8px;font-size:.88rem;color:var(--mute)}
+.sl input{grid-column:1/-1;width:100%;accent-color:var(--orange);margin:2px 0}
+.sl output{font:600 .8rem var(--f-mono);color:var(--fg)}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.fld{display:grid;gap:4px;font-size:.88rem;color:var(--mute);min-width:0}
+.fld input,.fld select,.fld textarea,.inp{width:100%;min-height:42px;padding:8px 10px;border-radius:6px;border:1px solid var(--line);background:var(--ink);color:var(--fg);font:400 1rem var(--f-body)}
+.fld textarea{min-height:96px;resize:vertical;font-family:var(--f-mono);font-size:.85rem;line-height:1.5}
+.fld input[type=color]{padding:3px;min-height:42px}
+.fld input[type=range]{padding:0;min-height:30px;accent-color:var(--orange);border:0;background:none}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.out{font:600 1.05rem var(--f-mono);color:var(--teal);overflow-wrap:anywhere}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.kv>span{color:var(--mute);font-size:.85rem}
+.kv>code{font:500 .95rem var(--f-mono);overflow-wrap:anywhere}
+.swatches{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+.sw{display:grid;align-content:end;min-height:96px;padding:8px;border-radius:6px;border:1px solid rgba(255,255,255,.12);font:600 .85rem var(--f-mono);cursor:pointer;text-align:left}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:480px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);font-size:.92rem;vertical-align:middle}
+th{color:var(--mute);font-weight:500;font-size:.8rem}
+td.m{font-family:var(--f-mono);white-space:nowrap}
+.vbox{position:relative;background:#000;border:1px solid var(--line);border-radius:6px;display:grid;place-items:center;min-height:200px;overflow:hidden}
+.vbox video{display:block;width:100%;max-height:60vh}
+.vbox .empty{position:absolute;inset:0;display:grid;place-content:center;gap:6px;text-align:center;padding:16px;color:var(--mute)}
+.rbar{position:relative;height:12px;background:var(--panel-2);border-radius:99px;overflow:hidden;margin:10px 0 4px}
+.rbar i{position:absolute;top:0;bottom:0;background:linear-gradient(90deg,var(--teal),var(--orange));left:0;width:100%}
+progress{width:100%;height:10px;accent-color:var(--orange)}
+.frames{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.frames figure{margin:0;display:grid;gap:6px}
+.frames img{width:100%;border-radius:4px;border:1px solid var(--line)}
+.preview-box{height:84px;border-radius:6px;border:1px solid var(--line)}
+
+/* services */
+.svc{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.svc article{padding:20px;border:1px solid var(--line);border-radius:8px;background:var(--panel);display:grid;gap:8px;align-content:start}
+.svc article:nth-child(3n+1) .ico{color:var(--orange)}
+.svc article:nth-child(3n+2) .ico{color:var(--teal)}
+.svc article:nth-child(3n) .ico{color:#ffd166}
+.svc .ico{width:30px;height:30px}
+.svc h3{font:700 1.15rem/1.3 var(--f-body)}
+.svc p{color:var(--mute);font-size:.95rem}
+
+/* before after */
+.ba{position:relative;--pos:50%;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#000;max-width:880px;aspect-ratio:8/5;user-select:none;touch-action:pan-y}
+.ba canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.ba .before{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.ba .line{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
+.ba .line::after{content:"↔";position:absolute;top:50%;left:50%;width:38px;height:38px;transform:translate(-50%,-50%);border-radius:50%;background:#fff;color:#0b0c0f;display:grid;place-items:center;font-weight:700}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba:focus-within{outline:2px solid var(--teal);outline-offset:2px}
+.ba .tag{position:absolute;top:10px;padding:2px 10px;border-radius:99px;background:rgba(11,12,15,.75);font:600 .75rem var(--f-mono);pointer-events:none}
+.ba .tag.l{left:10px}.ba .tag.r{right:10px;color:var(--orange)}
+
+/* process */
+.steps{display:grid;gap:0;counter-reset:s;max-width:46rem}
+.steps li{list-style:none;position:relative;padding:0 0 26px 56px;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--orange);color:#140803;font:600 1rem var(--f-mono)}
+.steps li::after{content:"";position:absolute;left:18px;top:44px;bottom:6px;width:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps h3{font:700 1.1rem/1.4 var(--f-body)}
+.steps p{color:var(--mute)}
+ol.steps{margin:0;padding:0}
+
+/* contact */
+.contact{background:linear-gradient(180deg,var(--ink),#10161a)}
+.wa-card{display:grid;gap:22px;padding:22px;border:1px solid rgba(42,212,193,.42);border-radius:14px;background:radial-gradient(500px 180px at 100% 0%,rgba(42,212,193,.09),transparent 65%),linear-gradient(145deg,#171b20,#101216);box-shadow:0 18px 50px rgba(0,0,0,.22)}
+@media(min-width:860px){.wa-card{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);padding:30px}}
+.wa-num{display:inline-block;font:600 clamp(1.35rem,5.4vw,2.15rem)/1.25 var(--f-mono);letter-spacing:.035em;color:var(--teal);overflow-wrap:anywhere;padding:10px 14px;border:1px solid rgba(42,212,193,.28);border-radius:10px;background:linear-gradient(135deg,rgba(42,212,193,.09),rgba(255,106,43,.06));box-shadow:inset 0 0 22px rgba(42,212,193,.035)}
+.soc-grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));margin-top:14px}
+.soc{display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 12px;align-items:center;padding:14px;border:1px solid var(--line);border-radius:11px;background:linear-gradient(145deg,#171a20,#111318);text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s}
+.soc:hover{border-color:var(--orange);transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22)}
+.soc .badge{grid-row:span 2;width:44px;height:44px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(145deg,rgba(255,106,43,.18),rgba(42,212,193,.1));border:1px solid rgba(255,255,255,.06);font:600 .85rem var(--f-mono);color:var(--orange)}
+.soc strong{line-height:1.3}
+.soc span{font-size:.82rem;color:var(--mute);line-height:1.3}
+footer{border-top:1px solid var(--line);padding-block:26px calc(90px + env(safe-area-inset-bottom,0px));color:var(--mute);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:35;display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 18px;border-radius:99px;background:#25d366;color:#04210f;font:700 .95rem var(--f-body);text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:60;max-width:calc(100% - 32px);padding:10px 16px;border-radius:8px;background:#fff;color:#0b0c0f;font-weight:600;font-size:.92rem}
+.sheet{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.85);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) 16px max(16px,env(safe-area-inset-bottom,0px))}
+.sheet-in{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;max-width:560px;width:100%;max-height:100%;overflow:auto;display:grid;gap:12px}
+.sheet-in img,.sheet-in video{width:100%;max-height:50vh;object-fit:contain;background:#000;border-radius:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M17 10l4-2.5v9L17 14"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M4 18l5-5 4 4 3-3 4 4"/></symbol>
+  <symbol id="i-hex" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 8l4 2.2v3.6L12 16l-4-2.2v-3.6L12 8z"/></symbol>
+  <symbol id="i-cc" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10.5 10a2 2 0 100 4M17 10a2 2 0 100 4"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 20l1.4-4.2A8 8 0 1112 20a8 8 0 01-3.6-.9L4 20z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 00-2-2H6a2 2 0 00-2 2v8a2 2 0 002 2h2"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="SAHILJUTT, home"><span class="brand-en">SAHIL<b>JUTT</b></span></a>
+    <nav class="nav" aria-label="Main menu">
+      <a href="#tools">Free tools</a><a href="#services">Services</a><a href="#grade">Color grading</a><a href="#process">How it works</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-o sm" data-wa href="#contact"><svg class="ico"><use href="#i-chat"/></svg>WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">Video editor · Graphic designer</p>
+    <h1><span class="h-en">SAHIL<b>JUTT</b></span></h1>
+    <p class="lead">YouTube videos, reels, thumbnails, logos and social media posts. I cut raw footage into edits that keep people watching to the end. Below you will also find my free editing tools, which run right in your browser.</p>
+    <div class="cta">
+      <a class="btn btn-o" data-wa href="#contact"><svg class="ico"><use href="#i-chat"/></svg>Chat on WhatsApp</a>
+      <a class="btn btn-t" href="#tools">Try the free tools</a>
+    </div>
+
+    <div class="showcase" aria-label="Creative editing showcase">
+      <div class="showcase-copy">
+        <span class="showcase-kicker"><i></i> CREATIVE STUDIO / 01</span>
+        <h2>Make every frame<br><em>feel cinematic.</em></h2>
+        <p>Bring your ideas to life with photo tools, colour looks and creator-ready designs.</p>
+        <a class="showcase-link" href="#tools">Open the editing studio <b>↗</b></a>
+      </div>
+      <div class="showcase-gallery">
+        <figure class="shot shot-main"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Cinematic mountain landscape"><figcaption><span>01 / LANDSCAPE</span><b>COLOR GRADE</b></figcaption></figure>
+        <figure class="shot shot-top"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=700&q=85" alt="Dramatic mountain sunset"><figcaption><span>02 / MOOD</span><b>GOLDEN HOUR</b></figcaption></figure>
+        <figure class="shot shot-bottom"><img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=700&q=85" alt="Creative photography setup"><figcaption><span>03 / CREATOR</span><b>VISUAL STORY</b></figcaption></figure>
+        <div class="gallery-stamp">SJ<br><small>EDIT LAB</small></div>
+      </div>
+    </div>
+
+    <div class="tl" aria-hidden="true">
+      <div class="tl-bar"><span>TC <span id="tc">00:00:04:13</span></span><span>V2 · V1 · A1</span><span>24 fps</span></div>
+      <div class="tl-body" id="tlBody">
+        <div class="tl-ruler"></div>
+        <div class="tl-track"><b>V2</b><div class="tl-lane"><i class="clip t" style="left:8%;width:22%">TITLE</i><i class="clip t" style="left:54%;width:28%">OVERLAY</i></div></div>
+        <div class="tl-track"><b>V1</b><div class="tl-lane"><i class="clip o" style="left:0;width:34%">INTRO</i><i class="clip o" style="left:35%;width:24%">B-ROLL</i><i class="clip o" style="left:60%;width:40%">MAIN SCENE</i></div></div>
+        <div class="tl-track"><b>A1</b><div class="tl-lane"><i class="clip a" id="wave" style="left:0;width:100%"></i></div></div>
+        <span class="playhead"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="tools">
+  <div class="wrap">
+    <div class="sec-h">
+      <p class="eyebrow">Free tools</p>
+      <h2>Your creative studio, right in your browser</h2>
+      <p class="sub">No app to install and no account to create. Your photos and videos never leave your phone or computer, because all the work happens here in your browser.</p>
+    </div>
+
+    <div class="feature-strip">
+      <div><span class="feature-icon">✦</span><b>Creative controls</b><small>Fine-tune every detail</small></div>
+      <div><span class="feature-icon">◈</span><b>Pro colour looks</b><small>Give photos a new mood</small></div>
+      <div><span class="feature-icon">▣</span><b>Creator formats</b><small>Ready for every platform</small></div>
+      <div><span class="feature-icon">↯</span><b>Private editing</b><small>Files stay in your browser</small></div>
+    </div>
+
+    <div class="studio-shell">
+    <div class="studio-topline"><span><i class="live-dot"></i> SAHILJUTT EDIT LAB</span><span>WORKSPACE <b>●</b> LOCAL MODE</span></div>
+    <div class="tabs" role="tablist" aria-label="Tool categories">
+      <button class="tab" role="tab" id="tab-photo" data-cat="photo" aria-selected="true">Photo tools</button>
+      <button class="tab" role="tab" id="tab-video" data-cat="video" aria-selected="false">Video tools</button>
+    </div>
+    <div class="cards" id="cards"></div>
+
+    <div class="panel" id="panel">
+
+      <!-- 1. Photo editor -->
+      <section class="tool" data-tool="editor" hidden>
+        <div class="tool-head"><h3>Photo editor and color grading</h3><p>Brightness, contrast, a cinematic teal and orange look, black and white, vignette. Choose your photo or try the sample.</p></div>
+        <div class="two">
+          <div><div class="stage"><canvas id="edCanvas" aria-label="Preview of the edited photo"></canvas></div><p class="note" id="edNote">A sample photo is showing. Choose your own photo.</p></div>
+          <div class="ctrls">
+            <label class="file"><input type="file" id="edFile" accept="image/*"><svg class="ico"><use href="#i-image"/></svg>Choose your photo</label>
+            <div class="chips" id="edPresets" role="group" aria-label="Preset looks"></div>
+            <div class="sliders" id="edSliders"></div>
+            <div class="chips"><button class="chip" id="edInvert" aria-pressed="false">Invert</button><button class="chip" id="edRotL">↺ Rotate</button><button class="chip" id="edRotR">↻ Rotate</button><button class="chip" id="edFlip">⇋ Flip</button><button class="chip" id="edReset">Reset</button></div>
+            <div class="row"><button class="btn btn-o" id="edPng"><svg class="ico"><use href="#i-save"/></svg>Save PNG</button><button class="btn" id="edJpg"><svg class="ico"><use href="#i-save"/></svg>Save JPG</button></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Crop / compress -->
+      <section class="tool" data-tool="crop" hidden>
+        <div class="tool-head"><h3>Crop, resize and compress</h3><p>Crop to a reel, post or cover size. Make the file lighter, or convert between JPG, PNG and WebP.</p></div>
+        <div class="two">
+          <div><div class="stage"><canvas id="crCanvas" aria-label="Crop preview"></canvas></div><p class="note" id="crInfo"></p></div>
+          <div class="ctrls">
+            <label class="file"><input type="file" id="crFile" accept="image/*"><svg class="ico"><use href="#i-image"/></svg>Choose your photo</label>
+            <div class="chips" id="crRatios" role="group" aria-label="Crop ratio"></div>
+            <div class="sliders">
+              <label class="sl" for="crZoom"><span>Zoom</span><output id="crZoomO">100%</output><input type="range" id="crZoom" min="100" max="300" value="100"></label>
+              <label class="sl" for="crX"><span>Left ↔ Right</span><output id="crXO">0</output><input type="range" id="crX" min="-100" max="100" value="0"></label>
+              <label class="sl" for="crY"><span>Up ↕ Down</span><output id="crYO">0</output><input type="range" id="crY" min="-100" max="100" value="0"></label>
+              <label class="sl" for="crQ"><span>Quality (JPG, WebP)</span><output id="crQO">85</output><input type="range" id="crQ" min="30" max="100" value="85"></label>
+            </div>
+            <div class="grid">
+              <label class="fld" for="crW">Output width
+                <select id="crW"><option value="0">Original size</option><option value="3840">3840 px</option><option value="1920">1920 px</option><option value="1280">1280 px</option><option value="1080" selected>1080 px</option><option value="720">720 px</option><option value="480">480 px</option></select></label>
+              <label class="fld" for="crFmt">Format
+                <select id="crFmt"><option value="jpg">JPG</option><option value="png">PNG</option><option value="webp">WebP</option></select></label>
+            </div>
+            <button class="btn btn-o" id="crSave"><svg class="ico"><use href="#i-save"/></svg>Save</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Thumbnail -->
+      <section class="tool" data-tool="thumb" hidden>
+        <div class="tool-head"><h3>Thumbnail and post maker</h3><p>Pick a background photo, write a big title and save it at the right size.</p></div>
+        <div class="two">
+          <div><div class="stage"><canvas id="thCanvas" aria-label="Thumbnail preview"></canvas></div><p class="note" id="thInfo"></p></div>
+          <div class="ctrls">
+            <div class="chips" id="thSizes" role="group" aria-label="Canvas size"></div>
+            <label class="file"><input type="file" id="thFile" accept="image/*"><svg class="ico"><use href="#i-image"/></svg>Choose background photo</label>
+            <label class="fld" for="thText">Title (press Enter for a new line)<textarea id="thText" rows="3">NEW VIDEO
+OUT NOW</textarea></label>
+            <label class="fld" for="thSub">Small line<input id="thSub" value="Watch now"></label>
+            <div class="grid">
+              <label class="fld" for="thFont">Font<select id="thFont"><option value="anton">Anton (bold)</option><option value="inter">Inter (clean)</option><option value="mono">JetBrains Mono</option></select></label>
+              <label class="fld" for="thAlign">Align<select id="thAlign"><option value="left">Left</option><option value="center">Center</option></select></label>
+              <label class="fld" for="thPos">Position<select id="thPos"><option value="top">Top</option><option value="mid">Middle</option><option value="bot" selected>Bottom</option></select></label>
+            </div>
+            <div class="grid">
+              <label class="fld" for="thColor">Text color<input type="color" id="thColor" value="#ffffff"></label>
+              <label class="fld" for="thStroke">Outline color<input type="color" id="thStroke" value="#0b0c0f"></label>
+              <label class="fld" for="thAccent">Accent color<input type="color" id="thAccent" value="#ff6a2b"></label>
+            </div>
+            <div class="sliders">
+              <label class="sl" for="thSize"><span>Text size</span><output id="thSizeO">16</output><input type="range" id="thSize" min="5" max="34" value="16"></label>
+              <label class="sl" for="thDark"><span>Darken background</span><output id="thDarkO">35</output><input type="range" id="thDark" min="0" max="85" value="35"></label>
+            </div>
+            <div class="row"><button class="chip" id="thBar" aria-pressed="true">Accent bar</button><button class="btn btn-o" id="thSave"><svg class="ico"><use href="#i-save"/></svg>Save PNG</button></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Palette -->
+      <section class="tool" data-tool="palette" hidden>
+        <div class="tool-head"><h3>Color palette from a photo</h3><p>Pull the main colors out of any photo. Click a color to copy its HEX code.</p></div>
+        <div class="ctrls">
+          <label class="file" style="justify-self:start"><input type="file" id="plFile" accept="image/*"><svg class="ico"><use href="#i-image"/></svg>Choose a photo</label>
+          <div class="swatches" id="plSw"></div>
+          <div class="row"><button class="btn" id="plCopy"><svg class="ico"><use href="#i-copy"/></svg>Copy all colors</button></div>
+          <p class="note" id="plNote">The colors of the sample photo are showing.</p>
+        </div>
+      </section>
+
+      <!-- 5. Color converter -->
+      <section class="tool" data-tool="color" hidden>
+        <div class="tool-head"><h3>Color converter and gradient</h3><p>Pick a color and copy its HEX, RGB and HSL codes. Build a CSS gradient from two colors.</p></div>
+        <div class="two">
+          <div class="ctrls">
+            <div class="grid"><label class="fld" for="ccPick">Pick a color<input type="color" id="ccPick" value="#ff6a2b"></label><label class="fld" for="ccHex">HEX code<input id="ccHex" value="#ff6a2b" maxlength="7" autocomplete="off" spellcheck="false"></label></div>
+            <div id="ccOut"></div>
+          </div>
+          <div class="ctrls">
+            <div class="preview-box" id="gdPrev" style="height:120px"></div>
+            <div class="grid"><label class="fld" for="gdA">Color 1<input type="color" id="gdA" value="#2ad4c1"></label><label class="fld" for="gdB">Color 2<input type="color" id="gdB" value="#ff6a2b"></label></div>
+            <label class="sl" for="gdAng"><span>Angle</span><output id="gdAngO">90°</output><input type="range" id="gdAng" min="0" max="360" value="90"></label>
+            <div class="kv"><span>CSS</span><code id="gdCss"></code><button class="chip" id="gdCopy">Copy</button></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Size guide -->
+      <section class="tool" data-tool="sizes" hidden>
+        <div class="tool-head"><h3>Social media size guide</h3><p>Common dimensions for every platform in one place. Click a size to copy it. Platforms change their sizes from time to time.</p></div>
+        <div class="tbl"><table><thead><tr><th>Where</th><th>Size (px)</th><th>Ratio</th><th></th></tr></thead><tbody id="szBody"></tbody></table></div>
+      </section>
+
+      <!-- 7. Video studio -->
+      <section class="tool" data-tool="video" hidden>
+        <div class="tool-head"><h3>Video trim and frame capture</h3><p>Choose a video, set the start and end time, pick a speed and save the clip. Grab any frame as a PNG.</p></div>
+        <div class="ctrls">
+          <label class="file" style="justify-self:start"><input type="file" id="vFile" accept="video/*"><svg class="ico"><use href="#i-video"/></svg>Choose a video</label>
+          <div class="vbox"><video id="vid" controls playsinline preload="metadata"></video><div class="empty" id="vEmpty"><strong>No video chosen yet</strong><span>Use the button above to choose your video file.</span></div></div>
+          <p class="note" id="vInfo"></p>
+          <div><div class="rbar" aria-hidden="true"><i id="vSel"></i></div></div>
+          <div class="grid">
+            <label class="fld" for="vStart">Start (seconds)<input type="number" id="vStart" min="0" step="0.1" value="0"></label>
+            <label class="fld" for="vEnd">End (seconds)<input type="number" id="vEnd" min="0" step="0.1" value="0"></label>
+            <label class="fld" for="vSpeed">Speed<select id="vSpeed"><option value="0.5">0.5x slow</option><option value="0.75">0.75x</option><option value="1" selected>1x normal</option><option value="1.25">1.25x</option><option value="1.5">1.5x</option><option value="2">2x fast</option></select></label>
+          </div>
+          <div class="chips"><button class="chip" id="vSetS">Start here</button><button class="chip" id="vSetE">End here</button><button class="chip" id="vBack">‹ 0.1 s</button><button class="chip" id="vFwd">0.1 s ›</button></div>
+          <div class="row"><button class="btn btn-o" id="vRec"><svg class="ico"><use href="#i-save"/></svg>Save clip</button><button class="btn btn-t" id="vShot"><svg class="ico"><use href="#i-image"/></svg>Capture frame</button></div>
+          <progress id="vProg" max="100" value="0" hidden></progress>
+          <p class="note">The clip is recorded in real time, so it takes as long to save as it takes to play, and it is saved as WebM or MP4. This works best in Chrome, Edge and Firefox on a computer.</p>
+          <div class="frames" id="vFrames"></div>
+        </div>
+      </section>
+
+      <!-- 8. Bitrate -->
+      <section class="tool" data-tool="bitrate" hidden>
+        <div class="tool-head"><h3>Video file size calculator</h3><p>Enter the length and bitrate to see the estimated file size.</p></div>
+        <div class="ctrls">
+          <div class="grid">
+            <label class="fld" for="brMin">Minutes<input type="number" id="brMin" min="0" value="10"></label>
+            <label class="fld" for="brSec">Seconds<input type="number" id="brSec" min="0" max="59" value="0"></label>
+            <label class="fld" for="brV">Video bitrate (Mbps)<input type="number" id="brV" min="0.1" step="0.1" value="8"></label>
+            <label class="fld" for="brA">Audio bitrate (kbps)<input type="number" id="brA" min="0" step="16" value="192"></label>
+          </div>
+          <div class="chips" id="brPre" role="group" aria-label="Bitrate presets"></div>
+          <div class="kv"><span>Estimated size</span><code class="out" id="brOut"></code><span></span></div>
+          <p class="note">This is an estimate based on the average bitrate. The real file can be a little smaller or larger.</p>
+        </div>
+      </section>
+
+      <!-- 9. Timecode -->
+      <section class="tool" data-tool="timecode" hidden>
+        <div class="tool-head"><h3>Timecode converter</h3><p>Convert between seconds, frames and HH:MM:SS:FF timecode. Fill in any one field and the others update.</p></div>
+        <div class="ctrls">
+          <div class="grid">
+            <label class="fld" for="tcFps">Frame rate (fps)<select id="tcFps"><option>24</option><option>25</option><option selected>30</option><option>50</option><option>60</option></select></label>
+            <label class="fld" for="tcSec">Seconds<input type="number" id="tcSec" min="0" step="0.001" value="90.5"></label>
+            <label class="fld" for="tcFr">Total frames<input type="number" id="tcFr" min="0" step="1"></label>
+            <label class="fld" for="tcTc">Timecode<input id="tcTc" placeholder="00:01:30:15" autocomplete="off"></label>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. SRT -->
+      <section class="tool" data-tool="srt" hidden>
+        <div class="tool-head"><h3>Subtitle (SRT) timing shifter</h3><p>Subtitles running ahead of or behind the voice? Move the timing of the whole file in one go.</p></div>
+        <div class="ctrls">
+          <label class="fld" for="srtIn">Paste your SRT here<textarea id="srtIn" rows="8" spellcheck="false">1
+00:00:01,000 --> 00:00:03,500
+Hello everyone, welcome.
+
+2
+00:00:04,000 --> 00:00:07,250
+Today we will learn video editing.</textarea></label>
+          <div class="grid"><label class="fld" for="srtShift">Shift by (seconds, negative works too)<input type="number" id="srtShift" step="0.1" value="1.5"></label></div>
+          <div class="row"><button class="btn btn-o" id="srtGo">Shift timing</button></div>
+          <label class="fld" for="srtOut">Result<textarea id="srtOut" rows="8" readonly spellcheck="false"></textarea></label>
+          <div class="row"><button class="btn" id="srtCopy"><svg class="ico"><use href="#i-copy"/></svg>Copy</button><button class="btn" id="srtSave"><svg class="ico"><use href="#i-save"/></svg>Save file</button></div>
+          <p class="note">The file is saved as .txt. Rename it to .srt after saving.</p>
+        </div>
+      </section>
+
+      <!-- 11. Aspect -->
+      <section class="tool" data-tool="aspect" hidden>
+        <div class="tool-head"><h3>Aspect ratio calculator</h3><p>Enter your current size, see the ratio and work out a new size at the same ratio.</p></div>
+        <div class="ctrls">
+          <div class="grid">
+            <label class="fld" for="arW">Width<input type="number" id="arW" min="1" value="1920"></label>
+            <label class="fld" for="arH">Height<input type="number" id="arH" min="1" value="1080"></label>
+          </div>
+          <div class="kv"><span>Ratio</span><code class="out" id="arOut"></code><span></span></div>
+          <div class="grid">
+            <label class="fld" for="arNW">New width<input type="number" id="arNW" min="1" placeholder="1280"></label>
+            <label class="fld" for="arNH">New height<input type="number" id="arNH" min="1" placeholder="720"></label>
+          </div>
+        </div>
+      </section>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-h"><p class="eyebrow">Services</p><h2>What I do</h2><p class="sub">From a short reel to a long YouTube video. Whatever the job, tell me about it on WhatsApp.</p></div>
+    <div class="svc">
+      <article><svg class="ico"><use href="#i-video"/></svg><h3>Video editing</h3><p>YouTube videos, weddings, events and ads. Cutting, transitions, sound mixing and the final export.</p></article>
+      <article><svg class="ico"><use href="#i-phone"/></svg><h3>Reels and shorts</h3><p>Vertical 9:16 edits for Instagram, Facebook, TikTok and YouTube Shorts, with fast cuts and captions.</p></article>
+      <article><svg class="ico"><use href="#i-sliders"/></svg><h3>Color grading</h3><p>Cinematic looks, clean skin tones and consistent color across the whole video.</p></article>
+      <article><svg class="ico"><use href="#i-image"/></svg><h3>Thumbnails and posters</h3><p>YouTube thumbnails that earn the click, plus social media posts, posters and banners.</p></article>
+      <article><svg class="ico"><use href="#i-hex"/></svg><h3>Logo and branding</h3><p>Logos, color palettes, visiting cards and covers for your Facebook page or YouTube channel.</p></article>
+      <article><svg class="ico"><use href="#i-cc"/></svg><h3>Captions and motion text</h3><p>Subtitles, animated titles and lower thirds for your videos.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="grade" style="background:var(--panel)">
+  <div class="wrap">
+    <div class="sec-h"><p class="eyebrow">Color grading</p><h2>How grading changes footage</h2><p class="sub">Drag the slider. The left side is plain footage and the right side is the same image after a cinematic teal and orange grade. This is a sample painting, not client work.</p></div>
+    <div class="ba" id="ba">
+      <canvas id="baAfter" width="1280" height="800"></canvas>
+      <canvas id="baBefore" class="before" width="1280" height="800"></canvas>
+      <span class="tag l">BEFORE</span><span class="tag r">AFTER</span>
+      <span class="line"></span>
+      <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Before and after comparison slider">
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="work" hidden>
+  <div class="wrap">
+    <div class="sec-h"><p class="eyebrow">My work</p><h2>Selected projects</h2></div>
+    <div class="soc-grid" id="workGrid"></div>
+  </div>
+</section>
+
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec-h"><p class="eyebrow">How it works</p><h2>Your project in four steps</h2></div>
+    <ol class="steps">
+      <li><h3>Message me on WhatsApp</h3><p>Tell me what you need, where it will play and what the deadline is.</p></li>
+      <li><h3>Send raw files and references</h3><p>Share your footage, photos, logo and any reference video you like.</p></li>
+      <li><h3>First draft</h3><p>You see the first version of the edit, so the direction is settled early.</p></li>
+      <li><h3>Revisions and final file</h3><p>I add your feedback and deliver the final file in the right format and size.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div class="sec-h"><p class="eyebrow">Contact</p><h2>Let's talk on WhatsApp</h2><p class="sub">Pick your type of work and write a short message. The button opens WhatsApp with your message ready to send.</p></div>
+    <div class="wa-card">
+      <div class="ctrls">
+        <p class="eyebrow">WhatsApp number</p>
+        <p class="wa-num" id="waNum"></p>
+        <div class="row"><a class="btn btn-o" id="waOpen" data-wa href="#contact" target="_blank" rel="noopener noreferrer"><svg class="ico"><use href="#i-chat"/></svg>Open WhatsApp</a><button class="btn" id="waCopy"><svg class="ico"><use href="#i-copy"/></svg>Copy number</button></div>
+      </div>
+      <div class="ctrls">
+        <div class="grid">
+          <label class="fld" for="cfName">Your name<input id="cfName" autocomplete="name" placeholder="e.g. Ali"></label>
+          <label class="fld" for="cfType">Type of work<select id="cfType"><option>Video editing</option><option>Reels / shorts</option><option>Thumbnail / poster</option><option>Logo / branding</option><option>Color grading</option><option>Something else</option></select></label>
+        </div>
+        <label class="fld" for="cfMsg">Message<textarea id="cfMsg" rows="3" style="font-family:var(--f-body);font-size:1rem" placeholder="Tell me a little about the job"></textarea></label>
+        <a class="btn btn-o" id="waSend" href="#contact" target="_blank" rel="noopener noreferrer"><svg class="ico"><use href="#i-chat"/></svg>Send this message on WhatsApp</a>
+      </div>
+    </div>
+    <div class="sec-h" style="margin:44px 0 0"><p class="eyebrow">Social media</p><h2>All my pages in one place</h2></div>
+    <div class="soc-grid" id="socGrid"></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 SAHILJUTT</span><span>Video editing and graphic design</span></div></footer>
+
+<a class="fab" data-wa href="#contact" target="_blank" rel="noopener noreferrer" aria-label="Message on WhatsApp"><svg class="ico"><use href="#i-chat"/></svg>WhatsApp</a>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheetT"><div class="sheet-in" id="sheetIn"></div></div>
+
+<script>
+/* ===== Edit your details here ===== */
+const CONFIG = {
+  whatsapp: "923148436355",              // with country code, no + sign and no spaces
+  whatsappShow: "+92 314 8436355",
+  socials: [
+    { name: "Facebook",  label: "Facebook page",    tag: "FB", url: "https://www.facebook.com/share/18aQgjtGvC/" },
+    { name: "Instagram", label: "Instagram",        tag: "IG", url: "https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=okn77o9" },
+    { name: "YouTube",   label: "@sahiljutt05",     tag: "YT", url: "https://www.youtube.com/@sahiljutt05" },
+    { name: "TikTok",    label: "@sahiljutt_77",    tag: "TT", url: "https://www.tiktok.com/@sahiljutt_77" },
+    { name: "Telegram",  label: "Telegram channel", tag: "TG", url: "https://t.me/" },
+    { name: "LinkedIn",  label: "LinkedIn",         tag: "IN", url: "https://www.linkedin.com/" }
+  ],
+  projects: []   // e.g. { title: "Wedding highlight", tag: "Video", url: "https://..." }
+};
+
+/* ===== helpers ===== */
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const fmtBytes = n => n < 1024 ? n + " B" : n < 1048576 ? (n / 1024).toFixed(0) + " KB" : (n / 1048576).toFixed(2) + " MB";
+const pad = (n, l = 2) => String(n).padStart(l, "0");
+function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+let toastT;
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => t.hidden = true, 2200); }
+async function copyText(txt) {
+  try { await navigator.clipboard.writeText(txt); toast("Copied: " + (txt.length > 40 ? txt.slice(0, 40) + "…" : txt)); return; } catch (e) {}
+  try {
+    const ta = document.createElement("textarea"); ta.value = txt; ta.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(ta); ta.select();
+    const ok = document.execCommand("copy"); ta.remove();
+    toast(ok ? "Copied" : "Could not copy. Please select the text and copy it yourself");
+  } catch (e) { toast("Could not copy. Please select the text and copy it yourself"); }
+}
+let dl = null;
+setTimeout(async () => { try { dl = (await window.claude?.use?.("downloads")) || null; } catch (e) { dl = null; } }, 0);
+function showSheet(blob, name, url) {
+  const isImg = blob.type.startsWith("image/"), isVid = blob.type.startsWith("video/");
+  $("#sheetIn").innerHTML = `<h3 id="sheetT">${esc(name)}</h3>` +
+    (isImg ? `<img src="${url}" alt="">` : isVid ? `<video src="${url}" controls playsinline></video>` : "") +
+    `<p class="note">${isImg || isVid ? "Long-press or right-click the file to save it." : "Use the button below to open the file."}</p>` +
+    `<div class="row"><a class="btn btn-o" href="${url}" download="${esc(name)}">Download file</a><button class="btn" id="sheetX">Close</button></div>`;
+  $("#sheet").hidden = false; $("#sheetX").focus();
+}
+$("#sheet").addEventListener("click", e => { if (e.target.id === "sheet" || e.target.id === "sheetX") $("#sheet").hidden = true; });
+document.addEventListener("keydown", e => { if (e.key === "Escape") $("#sheet").hidden = true; });
+async function saveFile(blob, name) {
+  if (dl) {
+    try { await dl.save({ filename: name, data: blob }); toast("Saved"); return; }
+    catch (e) { if (e && e.code === "declined") return; if (e && e.code === "rate_limited") { toast("Please wait a moment and try again"); return; } }
+  }
+  const url = URL.createObjectURL(blob);
+  let framed = false; try { framed = window.top !== window.self; } catch (e) { framed = true; }
+  if (!framed) { const a = document.createElement("a"); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove(); toast("Download started"); }
+  else showSheet(blob, name, url);
+}
+const canvasBlob = (c, type, q) => new Promise(r => c.toBlob(r, type, q));
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-copy]"); if (b) copyText(b.dataset.copy);
+});
+
+/* ===== links from CONFIG ===== */
+const waLink = t => "https://wa.me/" + CONFIG.whatsapp + (t ? "?text=" + encodeURIComponent(t) : "");
+$$("[data-wa]").forEach(a => a.href = waLink("Hi Sahil, I would like to talk to you about a project."));
+$("#waNum").textContent = CONFIG.whatsappShow;
+$("#waCopy").addEventListener("click", () => copyText(CONFIG.whatsappShow));
+function updateSend() {
+  const n = $("#cfName").value.trim(), t = $("#cfType").value, m = $("#cfMsg").value.trim();
+  $("#waSend").href = waLink("Hi Sahil, " + (n ? "this is " + n + ". " : "") + "I need help with: " + t + "." + (m ? "
+" + m : ""));
+}
+["#cfName", "#cfType", "#cfMsg"].forEach(s => $(s).addEventListener("input", updateSend)); updateSend();
+$("#socGrid").innerHTML = CONFIG.socials.filter(s => /^https:\/\//.test(s.url)).map(s =>
+  `<a class="soc" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="badge">${esc(s.tag)}</span><strong>${esc(s.name)}</strong><span>${esc(s.label)}</span></a>`).join("");
+if (CONFIG.projects.length) {
+  $("#work").hidden = false;
+  $("#workGrid").innerHTML = CONFIG.projects.filter(p => /^https:\/\//.test(p.url)).map(p =>
+    `<a class="soc" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span class="badge">▶</span><strong>${esc(p.title)}</strong><span>${esc(p.tag || "")}</span></a>`).join("");
+}
+
+/* ===== hero timeline ===== */
+(function () {
+  const lane = $("#wave"); let h = "";
+  for (let i = 0; i < 110; i++) h += `<s style="height:${14 + Math.abs(Math.sin(i * .37) * Math.cos(i * .11)) * 78}%"></s>`;
+  lane.innerHTML = h;
+  const body = $("#tlBody"), tc = $("#tc");
+  const set = p => { body.style.setProperty("--p", p.toFixed(4)); const fr = Math.floor(p * 12 * 24); tc.textContent = `00:00:${pad(Math.floor(fr / 24))}:${pad(fr % 24)}`; };
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const t0 = performance.now();
+  (function loop(t) { set(((t - t0) % 12000) / 12000); requestAnimationFrame(loop); })(t0);
+})();
+
+/* ===== sample image ===== */
+function makeSample() {
+  const c = document.createElement("canvas"); c.width = 1280; c.height = 800; const x = c.getContext("2d");
+  let g = x.createLinearGradient(0, 0, 0, 540); g.addColorStop(0, "#7e9bb0"); g.addColorStop(.55, "#c9c3b4"); g.addColorStop(1, "#e8c99b"); x.fillStyle = g; x.fillRect(0, 0, 1280, 800);
+  const sg = x.createRadialGradient(860, 330, 10, 860, 330, 190); sg.addColorStop(0, "#fff3d6"); sg.addColorStop(.25, "#f6d9a4"); sg.addColorStop(1, "rgba(246,217,164,0)"); x.fillStyle = sg; x.fillRect(560, 60, 600, 600);
+  [["#8d9a98", 390, 70, .004, .3], ["#6d7f80", 450, 60, .006, 1.7], ["#4c6264", 505, 50, .009, 3.1]].forEach(([col, base, amp, f, ph]) => {
+    x.fillStyle = col; x.beginPath(); x.moveTo(0, 800);
+    for (let i = 0; i <= 1280; i += 8) x.lineTo(i, base - amp * (Math.sin(i * f + ph) + .6 * Math.sin(i * f * 2.3 + ph * 2)));
+    x.lineTo(1280, 800); x.fill();
+  });
+  const wg = x.createLinearGradient(0, 545, 0, 800); wg.addColorStop(0, "#648489"); wg.addColorStop(1, "#2e444d"); x.fillStyle = wg; x.fillRect(0, 545, 1280, 255);
+  x.fillStyle = "rgba(255,230,170,.35)"; for (let i = 0; i < 12; i++) x.fillRect(860 - 70 + i * 4, 565 + i * 18, 140 - i * 8, 5);
+  x.fillStyle = "#1f2a2e"; x.beginPath(); x.ellipse(250, 660, 160, 42, 0, 0, 7); x.fill(); x.fillRect(240, 540, 20, 110); x.beginPath(); x.arc(250, 526, 15, 0, 7); x.fill();
+  return c;
+}
+const SAMPLE = makeSample();
+function loadImg(file) {
+  return new Promise((res, rej) => { const u = URL.createObjectURL(file), im = new Image(); im.onload = () => { res(im); }; im.onerror = () => { rej(); toast("This photo could not be opened"); }; im.src = u; });
+}
+const dim = s => ({ w: s.naturalWidth || s.width, h: s.naturalHeight || s.height });
+
+/* ===== grading engine ===== */
+const BLUR_OK = typeof CanvasRenderingContext2D !== "undefined" && "filter" in CanvasRenderingContext2D.prototype;
+const P0 = { brightness: 0, contrast: 0, saturation: 0, warmth: 0, tone: 0, hue: 0, gray: 0, sepia: 0, vignette: 0, blur: 0, invert: 0 };
+function grade(img, p) {
+  const d = img.data, w = img.width, h = img.height;
+  const br = 1 + p.brightness / 100, ct = 1 + p.contrast / 100, sat = 1 + p.saturation / 100, wm = p.warmth * .45, tn = p.tone * .7, gr = p.gray / 100, sp = p.sepia / 100, vg = p.vignette / 100;
+  const a = p.hue * Math.PI / 180, cs = Math.cos(a), sn = Math.sin(a), doHue = p.hue !== 0;
+  const m0 = .213 + cs * .787 - sn * .213, m1 = .715 - cs * .715 - sn * .715, m2 = .072 - cs * .072 + sn * .928,
+        m3 = .213 - cs * .213 + sn * .143, m4 = .715 + cs * .285 + sn * .140, m5 = .072 - cs * .072 - sn * .283,
+        m6 = .213 - cs * .213 - sn * .787, m7 = .715 - cs * .715 + sn * .715, m8 = .072 + cs * .928 + sn * .072;
+  const cx = w / 2, cy = h / 2, md = Math.hypot(cx, cy);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    const i = (y * w + x) * 4; let r = d[i], g = d[i + 1], b = d[i + 2];
+    r *= br; g *= br; b *= br;
+    r = (r - 128) * ct + 128; g = (g - 128) * ct + 128; b = (b - 128) * ct + 128;
+    if (doHue) { const nr = r * m0 + g * m1 + b * m2, ng = r * m3 + g * m4 + b * m5, nb = r * m6 + g * m7 + b * m8; r = nr; g = ng; b = nb; }
+    let l = .299 * r + .587 * g + .114 * b;
+    r = l + (r - l) * sat; g = l + (g - l) * sat; b = l + (b - l) * sat;
+    if (wm) { r += wm; b -= wm; }
+    if (tn) { const t = (l / 255 - .5) * tn; r += t; g += t * .15; b -= t; }
+    if (gr) { l = .299 * r + .587 * g + .114 * b; r += (l - r) * gr; g += (l - g) * gr; b += (l - b) * gr; }
+    if (sp) { const sr = .393 * r + .769 * g + .189 * b, sg = .349 * r + .686 * g + .168 * b, sb = .272 * r + .534 * g + .131 * b; r += (sr - r) * sp; g += (sg - g) * sp; b += (sb - b) * sp; }
+    if (p.invert) { r = 255 - r; g = 255 - g; b = 255 - b; }
+    if (vg) { const f = 1 - vg * Math.pow(Math.hypot(x - cx, y - cy) / md, 2) * .95; r *= f; g *= f; b *= f; }
+    d[i] = r; d[i + 1] = g; d[i + 2] = b;
+  }
+}
+const PRESETS = {
+  "Original": {},
+  "Cinematic": { contrast: 18, saturation: 8, tone: 55, warmth: 6, vignette: 35 },
+  "B&W drama": { gray: 100, contrast: 30, vignette: 40 },
+  "Vintage": { sepia: 60, contrast: -8, saturation: -10, vignette: 45, warmth: 10 },
+  "Warm sunset": { warmth: 45, saturation: 20, brightness: 4 },
+  "Cool blue": { warmth: -40, contrast: 10, saturation: 5 },
+  "Pop": { saturation: 45, contrast: 15, brightness: 3 }
+};
+
+/* ===== tool switcher ===== */
+const TOOLS = [
+  { id: "editor", cat: "photo", t: "Photo editor", d: "Filters, grading, rotate" },
+  { id: "crop", cat: "photo", t: "Crop and compress", d: "Shrink files, change format" },
+  { id: "thumb", cat: "photo", t: "Thumbnail maker", d: "YouTube, reel and post covers" },
+  { id: "palette", cat: "photo", t: "Color palette", d: "Pull colors from a photo" },
+  { id: "color", cat: "photo", t: "Color converter", d: "HEX, RGB, HSL, gradients" },
+  { id: "sizes", cat: "photo", t: "Size guide", d: "Dimensions for every platform" },
+  { id: "video", cat: "video", t: "Video trim and frame", d: "Cut clips, grab frames" },
+  { id: "bitrate", cat: "video", t: "File size calculator", d: "From bitrate to MB and GB" },
+  { id: "timecode", cat: "video", t: "Timecode converter", d: "Seconds, frames, timecode" },
+  { id: "srt", cat: "video", t: "Subtitle shifter", d: "Shift SRT timing" },
+  { id: "aspect", cat: "video", t: "Aspect ratio", d: "Ratio and new size" }
+];
+const inits = {}, done = {};
+let curCat = "photo", curTool = "editor";
+function drawCards() {
+  $("#cards").innerHTML = TOOLS.filter(t => t.cat === curCat).map(t =>
+    `<button class="card" data-id="${t.id}" aria-pressed="${t.id === curTool}"><strong>${t.t}</strong><span>${t.d}</span></button>`).join("");
+}
+function openTool(id, scroll) {
+  curTool = id; const t = TOOLS.find(x => x.id === id); curCat = t.cat;
+  $$(".tab").forEach(b => b.setAttribute("aria-selected", b.dataset.cat === curCat));
+  drawCards();
+  $$(".tool").forEach(s => s.hidden = s.dataset.tool !== id);
+  if (!done[id]) { done[id] = true; inits[id] && inits[id](); }
+  if (scroll) $("#panel").scrollIntoView({ block: "start" });
+}
+$("#cards").addEventListener("click", e => { const b = e.target.closest(".card"); if (b) openTool(b.dataset.id, true); });
+$$(".tab").forEach(b => b.addEventListener("click", () => { const c = b.dataset.cat; if (c !== curCat) openTool(TOOLS.find(t => t.cat === c).id, false); }));
+
+/* ===== 1. editor ===== */
+inits.editor = function () {
+  const SL = [["brightness", "Brightness", -100, 100], ["contrast", "Contrast", -100, 100], ["saturation", "Saturation", -100, 100], ["warmth", "Cool ← → Warm", -100, 100], ["tone", "Teal and orange look", 0, 100], ["hue", "Hue", -180, 180], ["gray", "Black and white", 0, 100], ["sepia", "Sepia", 0, 100], ["vignette", "Vignette", 0, 100], ["blur", "Blur", 0, 20]].filter(s => s[0] !== "blur" || BLUR_OK);
+  $("#edSliders").innerHTML = SL.map(([k, l, mn, mx]) => `<label class="sl" for="ed-${k}"><span>${l}</span><output id="ed-${k}-o">0</output><input type="range" id="ed-${k}" data-k="${k}" min="${mn}" max="${mx}" value="0"></label>`).join("");
+  $("#edPresets").innerHTML = Object.keys(PRESETS).map((n, i) => `<button class="chip" data-p="${esc(n)}" aria-pressed="${i === 0}">${n}</button>`).join("");
+  const S = { src: SAMPLE, rot: 0, flip: false, p: { ...P0 } };
+  const cv = $("#edCanvas");
+  function render(target, maxSide) {
+    const { w: sw, h: sh } = dim(S.src), r = S.rot % 4, swap = r % 2 === 1;
+    const ow = swap ? sh : sw, oh = swap ? sw : sh, sc = Math.min(1, maxSide / Math.max(ow, oh));
+    const w = Math.max(1, Math.round(ow * sc)), h = Math.max(1, Math.round(oh * sc));
+    target.width = w; target.height = h;
+    const x = target.getContext("2d", { willReadFrequently: true });
+    x.save(); if (BLUR_OK && S.p.blur) x.filter = `blur(${S.p.blur * sc}px)`;
+    x.translate(w / 2, h / 2); x.rotate(r * Math.PI / 2); if (S.flip) x.scale(-1, 1);
+    x.drawImage(S.src, -sw * sc / 2, -sh * sc / 2, sw * sc, sh * sc); x.restore();
+    const id = x.getImageData(0, 0, w, h); grade(id, S.p); x.putImageData(id, 0, 0);
+  }
+  let q = 0; const draw = () => { cancelAnimationFrame(q); q = requestAnimationFrame(() => render(cv, 1000)); };
+  const sync = () => { SL.forEach(([k]) => { $("#ed-" + k).value = S.p[k]; $("#ed-" + k + "-o").textContent = S.p[k]; }); $("#edInvert").setAttribute("aria-pressed", !!S.p.invert); };
+  $("#edSliders").addEventListener("input", e => { const k = e.target.dataset.k; if (!k) return; S.p[k] = +e.target.value; $("#ed-" + k + "-o").textContent = e.target.value; $$("#edPresets .chip").forEach(c => c.setAttribute("aria-pressed", "false")); draw(); });
+  $("#edPresets").addEventListener("click", e => {
+    const b = e.target.closest(".chip"); if (!b) return;
+    S.p = { ...P0, ...PRESETS[b.dataset.p] }; sync(); draw();
+    $$("#edPresets .chip").forEach(c => c.setAttribute("aria-pressed", c === b));
+  });
+  $("#edInvert").addEventListener("click", () => { S.p.invert = S.p.invert ? 0 : 1; sync(); draw(); });
+  $("#edRotL").addEventListener("click", () => { S.rot = (S.rot + 3) % 4; draw(); });
+  $("#edRotR").addEventListener("click", () => { S.rot = (S.rot + 1) % 4; draw(); });
+  $("#edFlip").addEventListener("click", () => { S.flip = !S.flip; draw(); });
+  $("#edReset").addEventListener("click", () => { S.p = { ...P0 }; S.rot = 0; S.flip = false; sync(); draw(); $$("#edPresets .chip").forEach((c, i) => c.setAttribute("aria-pressed", i === 0)); });
+  $("#edFile").addEventListener("change", async e => { const f = e.target.files[0]; if (!f) return; try { S.src = await loadImg(f); S.rot = 0; S.flip = false; $("#edNote").textContent = f.name + " (" + dim(S.src).w + "×" + dim(S.src).h + ")"; draw(); } catch (x) {} });
+  async function save(type, ext) {
+    const t = document.createElement("canvas"); render(t, 3600);
+    if (type === "image/jpeg") { const u = document.createElement("canvas"); u.width = t.width; u.height = t.height; const x = u.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, u.width, u.height); x.drawImage(t, 0, 0); saveFile(await canvasBlob(u, type, .92), "SAHILJUTT-edit." + ext); }
+    else saveFile(await canvasBlob(t, type), "SAHILJUTT-edit." + ext);
+  }
+  $("#edPng").addEventListener("click", () => save("image/png", "png"));
+  $("#edJpg").addEventListener("click", () => save("image/jpeg", "jpg"));
+  sync(); render(cv, 1000);
+};
+
+/* ===== 2. crop ===== */
+inits.crop = function () {
+  const RATIOS = [["Original", 0], ["1:1", 1], ["4:5", 4 / 5], ["9:16", 9 / 16], ["16:9", 16 / 9], ["3:2", 3 / 2]];
+  $("#crRatios").innerHTML = RATIOS.map(([n], i) => `<button class="chip" data-i="${i}" aria-pressed="${i === 1}">${n}</button>`).join("");
+  const S = { src: SAMPLE, ar: 1, size: 0, blob: 0 };
+  const cv = $("#crCanvas"), $v = id => +$("#" + id).value;
+  function geom() {
+    const { w: sw, h: sh } = dim(S.src), z = $v("crZoom") / 100; let cw = sw, ch = sh;
+    if (S.ar) { if (sw / sh > S.ar) { ch = sh; cw = sh * S.ar; } else { cw = sw; ch = sw / S.ar; } }
+    cw /= z; ch /= z;
+    const cx = sw / 2 + $v("crX") / 100 * (sw - cw) / 2 - cw / 2, cy = sh / 2 + $v("crY") / 100 * (sh - ch) / 2 - ch / 2;
+    let ow = +$("#crW").value || Math.round(cw); ow = Math.min(ow, 6000); const oh = Math.round(ow * ch / cw);
+    return { cx, cy, cw, ch, ow, oh };
+  }
+  function paint(target, g, maxW, white) {
+    const sc = maxW ? Math.min(1, maxW / g.ow) : 1, w = Math.max(1, Math.round(g.ow * sc)), h = Math.max(1, Math.round(g.oh * sc));
+    target.width = w; target.height = h; const x = target.getContext("2d");
+    if (white) { x.fillStyle = "#fff"; x.fillRect(0, 0, w, h); }
+    x.drawImage(S.src, g.cx, g.cy, g.cw, g.ch, 0, 0, w, h);
+  }
+  const fmt = () => { const f = $("#crFmt").value; return { type: f === "png" ? "image/png" : f === "webp" ? "image/webp" : "image/jpeg", ext: f }; };
+  let est = 0;
+  async function estimate() {
+    const g = geom(), f = fmt(), t = document.createElement("canvas"); paint(t, g, 0, f.ext === "jpg");
+    const b = await canvasBlob(t, f.type, $v("crQ") / 100), my = ++est; if (my !== est || !b) return;
+    $("#crInfo").textContent = `Original: ${dim(S.src).w}×${dim(S.src).h}${S.size ? " · " + fmtBytes(S.size) : ""}  →  New: ${g.ow}×${g.oh} · ${fmtBytes(b.size)}`;
+  }
+  let tm; const draw = () => { const g = geom(); paint(cv, g, 800); clearTimeout(tm); tm = setTimeout(estimate, 250); };
+  const labels = () => { $("#crZoomO").textContent = $v("crZoom") + "%"; $("#crXO").textContent = $v("crX"); $("#crYO").textContent = $v("crY"); $("#crQO").textContent = $v("crQ"); };
+  ["crZoom", "crX", "crY", "crQ", "crW", "crFmt"].forEach(id => $("#" + id).addEventListener("input", () => { labels(); draw(); }));
+  $("#crRatios").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; S.ar = RATIOS[+b.dataset.i][1]; $$("#crRatios .chip").forEach(c => c.setAttribute("aria-pressed", c === b)); draw(); });
+  $("#crFile").addEventListener("change", async e => { const f = e.target.files[0]; if (!f) return; try { S.src = await loadImg(f); S.size = f.size; ["crX", "crY"].forEach(i => $("#" + i).value = 0); $("#crZoom").value = 100; labels(); draw(); } catch (x) {} });
+  $("#crSave").addEventListener("click", async () => { const g = geom(), f = fmt(), t = document.createElement("canvas"); paint(t, g, 0, f.ext === "jpg"); saveFile(await canvasBlob(t, f.type, $v("crQ") / 100), `SAHILJUTT-${g.ow}x${g.oh}.${f.ext}`); });
+  labels(); draw();
+};
+
+/* ===== 3. thumbnail ===== */
+inits.thumb = function () {
+  const SIZES = [["YouTube 1280×720", 1280, 720], ["Post 1080×1080", 1080, 1080], ["Reel / story 1080×1920", 1080, 1920], ["Facebook cover 1640×624", 1640, 624]];
+  $("#thSizes").innerHTML = SIZES.map(([n], i) => `<button class="chip" data-i="${i}" aria-pressed="${i === 0}">${n}</button>`).join("");
+  const S = { src: SAMPLE, size: SIZES[0], bar: true };
+  const cv = $("#thCanvas"), val = id => $("#" + id).value;
+  const FONTS = { anton: ['400', 'Anton, Impact, sans-serif', 1.08], inter: ['700', 'Inter, sans-serif', 1.2], mono: ['700', '"JetBrains Mono", monospace', 1.25] };
+  function wrap(x, text, maxW) {
+    const out = [];
+    text.split("
+").forEach(line => { let cur = ""; line.split(/\s+/).filter(Boolean).forEach(w => { const t = cur ? cur + " " + w : w; if (x.measureText(t).width > maxW && cur) { out.push(cur); cur = w; } else cur = t; }); out.push(cur); });
+    return out.filter((l, i, a) => l || i < a.length - 1);
+  }
+  function draw(target, scale) {
+    const [, W0, H0] = S.size, W = Math.round(W0 * scale), H = Math.round(H0 * scale);
+    target.width = W; target.height = H; const x = target.getContext("2d");
+    const { w: sw, h: sh } = dim(S.src), k = Math.max(W / sw, H / sh);
+    x.drawImage(S.src, (W - sw * k) / 2, (H - sh * k) / 2, sw * k, sh * k);
+    x.fillStyle = `rgba(0,0,0,${val("thDark") / 100})`; x.fillRect(0, 0, W, H);
+    const gd = x.createLinearGradient(0, H * .35, 0, H); gd.addColorStop(0, "rgba(0,0,0,0)"); gd.addColorStop(1, "rgba(0,0,0,.55)"); x.fillStyle = gd; x.fillRect(0, 0, W, H);
+    const [wt, fam, lh] = FONTS[val("thFont")], fs = H * val("thSize") / 100, pad = W * .06;
+    x.font = `${wt} ${fs}px ${fam}`; x.textBaseline = "top"; x.lineJoin = "round";
+    const lines = wrap(x, val("thText"), W - pad * 2), sfs = fs * .42, blockH = lines.length * fs * lh, subH = val("thSub").trim() ? sfs * 1.6 : 0, total = blockH + subH;
+    const pos = val("thPos"); let y = pos === "top" ? pad : pos === "mid" ? (H - total) / 2 : H - pad - total;
+    const center = val("thAlign") === "center"; x.textAlign = center ? "center" : "left"; const tx = center ? W / 2 : pad;
+    if (S.bar) { x.fillStyle = val("thAccent"); const bw = Math.max(8, W * .012); x.fillRect(center ? W / 2 - W * .05 : tx, y - bw * 2.4, W * .1, bw); }
+    x.font = `${wt} ${fs}px ${fam}`; x.lineWidth = Math.max(2, fs * .12);
+    lines.forEach(l => { x.strokeStyle = val("thStroke"); x.strokeText(l, tx, y); x.fillStyle = val("thColor"); x.fillText(l, tx, y); y += fs * lh; });
+    if (subH) { x.font = `700 ${sfs}px Inter, sans-serif`; x.lineWidth = Math.max(2, sfs * .12); x.strokeStyle = val("thStroke"); x.strokeText(val("thSub"), tx, y + sfs * .2); x.fillStyle = val("thAccent"); x.fillText(val("thSub"), tx, y + sfs * .2); }
+  }
+  const labels = () => { $("#thSizeO").textContent = val("thSize"); $("#thDarkO").textContent = val("thDark"); $("#thInfo").textContent = `Canvas: ${S.size[1]}×${S.size[2]} px`; };
+  const redraw = () => { labels(); draw(cv, Math.min(1, 900 / S.size[1])); };
+  const loadFonts = () => Promise.all([document.fonts.load("400 40px Anton", val("thText")), document.fonts.load("700 40px Inter", val("thText") + val("thSub")), document.fonts.load('700 40px "JetBrains Mono"', "Aa")]).catch(() => {});
+  ["thText", "thSub", "thFont", "thAlign", "thPos", "thColor", "thStroke", "thAccent", "thSize", "thDark"].forEach(id => $("#" + id).addEventListener("input", () => { redraw(); loadFonts().then(redraw); }));
+  $("#thSizes").addEventListener("click", e => { const b = e.target.closest(".chip"); if (!b) return; S.size = SIZES[+b.dataset.i]; $$("#thSizes .chip").forEach(c => c.setAttribute("aria-pressed", c === b)); redraw(); });
+  $("#thBar").addEventListener("click", e => { S.bar = !S.bar; e.currentTarget.setAttribute("aria-pressed", S.bar); redraw(); });
+  $("#thFile").addEventListener("change", async e => { const f = e.target.files[0]; if (!f) return; try { S.src = await loadImg(f); redraw(); } catch (x) {} });
+  $("#thSave").addEventListener("click", async () => { await loadFonts(); const t = document.createElement("canvas"); draw(t, 1); saveFile(await canvasBlob(t, "image/png"), `SAHILJUTT-thumb-${S.size[1]}x${S.size[2]}.png`); });
+  redraw(); loadFonts().then(redraw);
+};
+
+/* ===== 4. palette ===== */
+inits.palette = function () {
+  let cols = [];
+  const lum = h => { const n = parseInt(h.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255; return .299 * r + .587 * g + .114 * b; };
+  const hex = (r, g, b) => "#" + [r, g, b].map(v => pad(Math.round(v).toString(16).toUpperCase())).join("");
+  function extract(src) {
+    const { w, h } = dim(src), s = 80 / Math.max(w, h), c = document.createElement("canvas"); c.width = Math.max(1, Math.round(w * s)); c.height = Math.max(1, Math.round(h * s));
+    const x = c.getContext("2d", { willReadFrequently: true }); x.drawImage(src, 0, 0, c.width, c.height); const d = x.getImageData(0, 0, c.width, c.height).data, m = new Map();
+    for (let i = 0; i < d.length; i += 4) { if (d[i + 3] < 128) continue; const k = (d[i] >> 4) << 8 | (d[i + 1] >> 4) << 4 | (d[i + 2] >> 4), e = m.get(k) || { n: 0, r: 0, g: 0, b: 0 }; e.n++; e.r += d[i]; e.g += d[i + 1]; e.b += d[i + 2]; m.set(k, e); }
+    const arr = [...m.values()].sort((a, b) => b.n - a.n).map(e => [e.r / e.n, e.g / e.n, e.b / e.n]), pick = [];
+    for (const c2 of arr) { if (pick.every(p => Math.hypot(p[0] - c2[0], p[1] - c2[1], p[2] - c2[2]) > 50)) pick.push(c2); if (pick.length === 6) break; }
+    return pick.map(p => hex(...p));
+  }
+  function show(src) {
+    cols = extract(src);
+    $("#plSw").innerHTML = cols.map(c => `<button class="sw" data-copy="${c}" style="background:${c};color:${lum(c) > 140 ? "#0b0c0f" : "#fff"}" aria-label="Copy ${c}">${c}</button>`).join("");
+  }
+  $("#plFile").addEventListener("change", async e => { const f = e.target.files[0]; if (!f) return; try { show(await loadImg(f)); $("#plNote").textContent = "Colors from " + f.name + "."; } catch (x) {} });
+  $("#plCopy").addEventListener("click", () => copyText(cols.join(", ")));
+  show(SAMPLE);
+};
+
+/* ===== 5. color converter ===== */
+inits.color = function () {
+  const rgb = h => { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; };
+  const hsl = ([r, g, b]) => { r /= 255; g /= 255; b /= 255; const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn; let h = 0, s = 0; if (d) { s = d / (1 - Math.abs(2 * l - 1)); h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; h = Math.round(h * 60); if (h < 0) h += 360; } return [h, Math.round(s * 100), Math.round(l * 100)]; };
+  function show(h) {
+    const c = rgb(h), s = hsl(c), rows = [["HEX", h.toUpperCase()], ["RGB", `rgb(${c.join(", ")})`], ["HSL", `hsl(${s[0]}, ${s[1]}%, ${s[2]}%)`]];
+    $("#ccOut").innerHTML = rows.map(([k, v]) => `<div class="kv"><span>${k}</span><code>${esc(v)}</code><button class="chip" data-copy="${esc(v)}">Copy</button></div>`).join("");
+  }
+  const valid = v => /^#[0-9a-fA-F]{6}$/.test(v);
+  $("#ccPick").addEventListener("input", e => { $("#ccHex").value = e.target.value; show(e.target.value); });
+  $("#ccHex").addEventListener("input", e => { let v = e.target.value.trim(); if (v && v[0] !== "#") v = "#" + v; if (valid(v)) { $("#ccPick").value = v; show(v); } });
+  function grad() {
+    const css = `linear-gradient(${$("#gdAng").value}deg, ${$("#gdA").value}, ${$("#gdB").value})`;
+    $("#gdPrev").style.background = css; $("#gdCss").textContent = "background: " + css + ";"; $("#gdAngO").textContent = $("#gdAng").value + "°";
+  }
+  ["gdA", "gdB", "gdAng"].forEach(id => $("#" + id).addEventListener("input", grad));
+  $("#gdCopy").addEventListener("click", () => copyText($("#gdCss").textContent));
+  show("#ff6a2b"); grad();
+};
+
+/* ===== 6. size guide ===== */
+inits.sizes = function () {
+  const R = [["YouTube video", "1920×1080", "16:9"], ["YouTube thumbnail", "1280×720", "16:9"], ["YouTube channel banner", "2560×1440", "16:9"], ["Shorts, Reels, TikTok", "1080×1920", "9:16"], ["Instagram post (portrait)", "1080×1350", "4:5"], ["Instagram post (square)", "1080×1080", "1:1"], ["WhatsApp and Facebook story", "1080×1920", "9:16"], ["Facebook cover", "1640×624", "about 2.6:1"], ["X (Twitter) header", "1500×500", "3:1"], ["LinkedIn banner", "1584×396", "4:1"], ["Profile photo and logo", "800×800", "1:1"]];
+  $("#szBody").innerHTML = R.map(([a, b, c]) => `<tr><td>${a}</td><td class="m">${b}</td><td class="m">${c}</td><td><button class="chip" data-copy="${b}">Copy</button></td></tr>`).join("");
+};
+
+/* ===== 7. video ===== */
+inits.video = function () {
+  const v = $("#vid"); let url = null, busy = false, frames = 0;
+  const fmtT = s => { s = Math.round(s); return pad(Math.floor(s / 60)) + ":" + pad(s % 60); };
+  function bar() { const d = v.duration || 0; if (!d) return; const s = clamp(+$("#vStart").value || 0, 0, d), e = clamp(+$("#vEnd").value || d, 0, d); $("#vSel").style.left = s / d * 100 + "%"; $("#vSel").style.width = Math.max(0, e - s) / d * 100 + "%"; }
+  $("#vFile").addEventListener("change", e => {
+    const f = e.target.files[0]; if (!f) return; if (url) URL.revokeObjectURL(url);
+    url = URL.createObjectURL(f); v.src = url; $("#vEmpty").hidden = true;
+    v.onloadedmetadata = () => { $("#vStart").value = 0; $("#vEnd").value = v.duration.toFixed(1); $("#vInfo").textContent = `${f.name} · ${v.videoWidth}×${v.videoHeight} · ${fmtT(v.duration)} · ${fmtBytes(f.size)}`; bar(); };
+    v.onerror = () => { toast("This video could not be played in this browser"); $("#vEmpty").hidden = false; };
+  });
+  const need = () => { if (!v.duration) { toast("Choose a video first"); return false; } return true; };
+  $("#vSetS").addEventListener("click", () => { if (need()) { $("#vStart").value = v.currentTime.toFixed(1); bar(); } });
+  $("#vSetE").addEventListener("click", () => { if (need()) { $("#vEnd").value = v.currentTime.toFixed(1); bar(); } });
+  $("#vBack").addEventListener("click", () => { if (need()) { v.pause(); v.currentTime = Math.max(0, v.currentTime - .1); } });
+  $("#vFwd").addEventListener("click", () => { if (need()) { v.pause(); v.currentTime = Math.min(v.duration, v.currentTime + .1); } });
+  ["vStart", "vEnd"].forEach(id => $("#" + id).addEventListener("input", bar));
+  $("#vShot").addEventListener("click", async () => {
+    if (!need()) return; const c = document.createElement("canvas"); c.width = v.videoWidth; c.height = v.videoHeight; c.getContext("2d").drawImage(v, 0, 0);
+    const b = await canvasBlob(c, "image/png"); if (!b) { toast("Could not capture the frame"); return; }
+    const u = URL.createObjectURL(b), t = v.currentTime.toFixed(1), name = `SAHILJUTT-frame-${t}s.png`, fig = document.createElement("figure");
+    fig.innerHTML = `<img src="${u}" alt="Frame at ${t} seconds"><button class="chip">Save ${t}s</button>`; fig.querySelector("button").addEventListener("click", () => saveFile(b, name));
+    $("#vFrames").prepend(fig); if (++frames > 8) $("#vFrames").lastElementChild.remove(); toast("Frame added below");
+  });
+  $("#vRec").addEventListener("click", async () => {
+    if (!need() || busy) return;
+    const cap = v.captureStream || v.mozCaptureStream; if (!cap || typeof MediaRecorder === "undefined") { toast("Saving clips is not supported in this browser. Try Chrome on a computer"); return; }
+    const s = clamp(+$("#vStart").value || 0, 0, v.duration), e = clamp(+$("#vEnd").value || v.duration, 0, v.duration); if (e - s < .2) { toast("Set an end time later than the start time"); return; }
+    busy = true; $("#vRec").disabled = true; const pr = $("#vProg"); pr.hidden = false; pr.value = 0;
+    const mime = ["video/webm;codecs=vp9,opus", "video/webm;codecs=vp8,opus", "video/webm", "video/mp4"].find(t => MediaRecorder.isTypeSupported(t));
+    const stop = () => { busy = false; $("#vRec").disabled = false; pr.hidden = true; v.playbackRate = 1; };
+    try {
+      const rec = new MediaRecorder(cap.call(v), mime ? { mimeType: mime, videoBitsPerSecond: 6e6 } : undefined), chunks = [];
+      rec.ondataavailable = ev => ev.data.size && chunks.push(ev.data);
+      rec.onstop = () => { const type = rec.mimeType || "video/webm", b = new Blob(chunks, { type }); stop(); if (!b.size) { toast("The clip came out empty. Please try again"); return; } saveFile(b, "SAHILJUTT-clip." + (type.includes("mp4") ? "mp4" : "webm")); };
+      v.pause(); v.currentTime = s; await new Promise(r => v.addEventListener("seeked", r, { once: true }));
+      v.playbackRate = +$("#vSpeed").value; rec.start(250); await v.play();
+      (function tick() { if (!busy) return; pr.value = clamp((v.currentTime - s) / (e - s) * 100, 0, 100); if (v.currentTime >= e || v.ended) { v.pause(); rec.stop(); return; } requestAnimationFrame(tick); })();
+    } catch (err) { stop(); toast("The clip could not be recorded"); }
+  });
+};
+
+/* ===== 8. bitrate ===== */
+inits.bitrate = function () {
+  const PRE = [["2 Mbps", 2], ["4 Mbps", 4], ["8 Mbps", 8], ["16 Mbps", 16], ["35 Mbps", 35], ["50 Mbps", 50]];
+  $("#brPre").innerHTML = PRE.map(([n, v]) => `<button class="chip" data-v="${v}">${n}</button>`).join("");
+  const calc = () => {
+    const sec = (+$("#brMin").value || 0) * 60 + (+$("#brSec").value || 0), bits = ((+$("#brV").value || 0) * 1e6 + (+$("#brA").value || 0) * 1e3) * sec, bytes = bits / 8;
+    $("#brOut").textContent = bytes >= 1e9 ? (bytes / 1e9).toFixed(2) + " GB" : (bytes / 1e6).toFixed(1) + " MB";
+  };
+  $("#brPre").addEventListener("click", e => { const b = e.target.closest(".chip"); if (b) { $("#brV").value = b.dataset.v; calc(); } });
+  ["brMin", "brSec", "brV", "brA"].forEach(id => $("#" + id).addEventListener("input", calc)); calc();
+};
+
+/* ===== 9. timecode ===== */
+inits.timecode = function () {
+  const fps = () => +$("#tcFps").value;
+  const toTc = fr => { const f = fps(), s = Math.floor(fr / f); return `${pad(Math.floor(s / 3600))}:${pad(Math.floor(s / 60) % 60)}:${pad(s % 60)}:${pad(fr % f)}`; };
+  function fromSec() { const fr = Math.round((+$("#tcSec").value || 0) * fps()); $("#tcFr").value = fr; $("#tcTc").value = toTc(fr); }
+  $("#tcSec").addEventListener("input", fromSec); $("#tcFps").addEventListener("input", fromSec);
+  $("#tcFr").addEventListener("input", () => { const fr = Math.max(0, Math.round(+$("#tcFr").value || 0)); $("#tcSec").value = +(fr / fps()).toFixed(3); $("#tcTc").value = toTc(fr); });
+  $("#tcTc").addEventListener("input", () => {
+    const p = $("#tcTc").value.split(":").map(n => parseInt(n, 10)); if (!p.length || p.some(isNaN)) return;
+    while (p.length < 4) p.unshift(0); const [h, m, s, f] = p.slice(-4), fr = ((h * 60 + m) * 60 + s) * fps() + f;
+    $("#tcFr").value = fr; $("#tcSec").value = +(fr / fps()).toFixed(3);
+  });
+  fromSec();
+};
+
+/* ===== 10. srt ===== */
+inits.srt = function () {
+  function shift(text, sec) {
+    return text.replace(/(\d{1,2}):(\d{2}):(\d{2})[,.](\d{1,3})/g, (m, h, mi, s, ms) => {
+      let t = ((+h) * 3600 + (+mi) * 60 + (+s)) * 1000 + parseInt(ms.padEnd(3, "0"), 10); t = Math.max(0, Math.round(t + sec * 1000));
+      const H = Math.floor(t / 3600000), M = Math.floor(t / 60000) % 60, S = Math.floor(t / 1000) % 60, X = t % 1000; return `${pad(H)}:${pad(M)}:${pad(S)},${pad(X, 3)}`;
+    });
+  }
+  const go = () => { $("#srtOut").value = shift($("#srtIn").value, +$("#srtShift").value || 0); };
+  $("#srtGo").addEventListener("click", go);
+  $("#srtCopy").addEventListener("click", () => { if (!$("#srtOut").value) go(); copyText($("#srtOut").value); });
+  $("#srtSave").addEventListener("click", () => { if (!$("#srtOut").value) go(); saveFile(new Blob([$("#srtOut").value], { type: "text/plain" }), "subtitles-shifted.txt"); });
+  go();
+};
+
+/* ===== 11. aspect ===== */
+inits.aspect = function () {
+  const gcd = (a, b) => b ? gcd(b, a % b) : a;
+  function ratio() { const w = Math.round(+$("#arW").value), h = Math.round(+$("#arH").value); if (!w || !h) { $("#arOut").textContent = "—"; return; } const g = gcd(w, h); $("#arOut").textContent = `${w / g}:${h / g}  (${(w / h).toFixed(3)})`; }
+  ["arW", "arH"].forEach(id => $("#" + id).addEventListener("input", () => { ratio(); $("#arNW").value = ""; $("#arNH").value = ""; }));
+  $("#arNW").addEventListener("input", () => { const w = +$("#arW").value, h = +$("#arH").value, n = +$("#arNW").value; $("#arNH").value = w && n ? Math.round(n * h / w) : ""; });
+  $("#arNH").addEventListener("input", () => { const w = +$("#arW").value, h = +$("#arH").value, n = +$("#arNH").value; $("#arNW").value = h && n ? Math.round(n * w / h) : ""; });
+  ratio();
+};
+
+/* ===== before / after ===== */
+(function () {
+  const a = $("#baAfter"), b = $("#baBefore");
+  b.getContext("2d").drawImage(SAMPLE, 0, 0);
+  const x = a.getContext("2d", { willReadFrequently: true }); x.drawImage(SAMPLE, 0, 0);
+  const id = x.getImageData(0, 0, 1280, 800); grade(id, { ...P0, ...PRESETS["Cinematic"], tone: 80, contrast: 22, saturation: 14 }); x.putImageData(id, 0, 0);
+  const box = $("#ba"), r = $("#baRange"); r.addEventListener("input", () => box.style.setProperty("--pos", r.value + "%"));
+})();
+
+/* ===== start ===== */
+openTool("editor", false);
+</script>
+
+
+<nav class="mobile-dock" aria-label="Quick navigation">
+  <a href="#top"><span>⌂</span>Home</a>
+  <a href="#tools"><span>✦</span>Studio</a>
+  <a href="#services"><span>▧</span>Services</a>
+  <a href="#contact"><span>↗</span>Contact</a>
+</nav>
+
+</body></html>
